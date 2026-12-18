@@ -1,0 +1,11 @@
+# ScopeGuard v0.1 — sales prototype
+
+Deploy: create a NEW GitHub repository (do not overwrite another project), upload index.html, style.css, app.js and netlify.toml at the root, and connect the repo to a new Netlify site. No build command; publish directory `.`. Alternatively drag the unzipped folder into Netlify manual deploy. Open index.html locally for a preview.
+
+This is a static prototype. All data is fictional or session-only, no network or persistent storage. Do not enter actual customer records. CSV imports append to the existing sample; reset restores sample. Export CSV opens in Excel; print can save a PDF via browser. No live AI, authentication, payment, native XLSX, PDF parsing, or production-grade audit engine. The guide is deterministic. Prices are proposed, not an offer to purchase. No claims of guaranteed recovery.
+
+## Approved product specification
+Commercial cleaning companies with 5–50 employees; Michigan first, nationwide later. $499 flat-fee full audits; free demo and limited real audit planned; optional monitoring. Financial recovery, contract profitability, administrative savings. Cold calls first, other channels later. Premium midnight navy/emerald/white identity; responsive light/dark UI. Uploads and manual input, automated dashboard with optional human review, PDF and Excel deliverables, AI chat and recommendations, self-service onboarding with personal option, AI support with human escalation. Founder operates initially. Future customer-controlled storage or deletion after processing. Expand into landscaping and other commercial services. First 30 days: validate demand with premium demo, develop in stages. $250–500 initial budget, $5,000 monthly profit target.
+
+## Next gates
+1. Check brand/domain/trademark availability. 2. Interview prospects and validate workflow, sample records, pricing. 3. Specify evidence and audit calculations, prevent double counting, distinguish billed revenue and direct costs from net profit. 4. Build secure server-side upload, tenant isolation, retention/deletion, authentication, access controls, privacy terms, verified extraction and human review. 5. Add report generation, payment and AI only after validation. Never expose API keys in browser code.
